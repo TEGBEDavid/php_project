@@ -116,6 +116,7 @@ $demandes_count = mysqli_num_rows($demandes);
         <a class="active" href="dashboard.php"><i class="fa-solid fa-gauge me-2"></i> Tableau de bord</a>
         <a href="index.php"><i class="fa-solid fa-house me-2"></i> Accueil</a>
         <a href="contact.php"><i class="fa-solid fa-envelope me-2"></i> Contact</a>
+        <a href="annonce.php"><i class="fa-solid fa-user me-2"></i> Annonce</a>
         <a href="logout.php"><i class="fa-solid fa-arrow-right-from-bracket me-2"></i> Déconnexion</a>
     </div>
 
